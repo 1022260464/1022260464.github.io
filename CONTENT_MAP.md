@@ -1,7 +1,7 @@
 # 内容地图
 
 > 此文件由 `pnpm content:map` 自动生成，请勿手动编辑。
-> 共 7 篇文章，2 个模块。
+> 共 8 篇文章，2 个模块。
 
 ## 前端开发
 
@@ -15,6 +15,7 @@
 - `02` [A2UI：让 Agent 用组件协议生成界面](<./src/content/blog/a2ui-agent-ui-notes.md>) · `id: a2ui-agent-ui-notes`
 - `03` [Harness 工程与自我改进：模型外围的递归进化](<./src/content/blog/harness-engineering-self-improvement.md>) · `id: harness-engineering-self-improvement`
 - `04` [DeepSeek Harness 是怎么搭起来的：一篇通俗的架构介绍](<./src/content/blog/deepseek-harness-architecture.md>) · `id: deepseek-harness-architecture`
+- `05` [年初还在吹 Gemini，年末 GPT-6 都出到 6.2 了：2026 年 AI 圈到底有多快](<./src/content/blog/ai-2026-jan-vs-dec.md>) · `id: ai-2026-jan-vs-dec`
 
 ---
 
