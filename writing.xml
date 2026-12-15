@@ -6,6 +6,13 @@
         <description>记录代码学习、日常生活，以及前端、后端、算法与 AI 知识的个人网站。</description>
         <language>zh-CN</language>
         <item>
+          <title>年初还在吹 Gemini，年末 GPT-6 都出到 6.2 了：2026 年 AI 圈到底有多快</title>
+          <link>https://1022260464.github.io/writing/ai-2026-jan-vs-dec/</link>
+          <guid>https://1022260464.github.io/writing/ai-2026-jan-vs-dec/</guid>
+          <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+          <description>一年前 Gemini 3 Pro 霸榜的记忆还热乎着，一扭头 GPT-6.2、Gemini 4、Claude Fable 5.2 全站上 90 分了。用官方实测数据感叹一下这一年有多离谱。</description>
+        </item>
+        <item>
           <title>DeepSeek Harness 是怎么搭起来的：一篇通俗的架构介绍</title>
           <link>https://1022260464.github.io/writing/deepseek-harness-architecture/</link>
           <guid>https://1022260464.github.io/writing/deepseek-harness-architecture/</guid>
